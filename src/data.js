@@ -54,6 +54,28 @@ export const EXPERIENCE = [
   { company: 'COMSATS Software House', role: 'Junior Software Engineer', years: '2018 — 19', colors: ['#9a7bff', '#2a1bff'] },
 ]
 
+export const PROJECTS = [
+  // TODO: replace these examples with your own projects.
+  // href is optional: leave it out and the card isn't a link.
+  // art picks the cover pattern: 'flow' | 'rings' | 'dots' | 'waves'
+  {
+    title: 'Storefront Redesign', type: 'E-commerce', year: '2025', url: 'your-store.com',
+    description: 'A short line about what you built, the problem it solved and the result.',
+    tags: ['Shopify', 'Liquid', 'Figma'], colors: ['#ff5a1f', '#ffd23f'], art: 'rings',
+    href: 'https://example.com',
+  },
+  {
+    title: 'Admin Dashboard', type: 'Web app', year: '2024', url: 'dashboard.app',
+    description: 'A short line about what you built, the problem it solved and the result.',
+    tags: ['Angular', 'TypeScript', 'Bootstrap'], colors: ['#4b5cff', '#9be7ff'], art: 'waves',
+  },
+  {
+    title: 'Mobile App', type: 'Mobile', year: '2023', url: 'mobile.app',
+    description: 'A short line about what you built, the problem it solved and the result.',
+    tags: ['React Native', 'Figma'], colors: ['#00c985', '#d6ff5c'], art: 'flow',
+  },
+]
+
 export const CERTIFICATES = [
   { title: 'Google UX Design', issuer: 'Google', art: 'flow' },
   { title: 'Google Project Management', issuer: 'Google', art: 'rings' },

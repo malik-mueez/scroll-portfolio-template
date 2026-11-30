@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import ShaderBackground from './components/ShaderBackground'
 import HorizontalScroll from './components/HorizontalScroll'
 import { Loader, Cursor, Nav, Hud } from './components/Chrome'
-import { Hero, Skills, About, Experience, Certificates, Contact } from './components/Sections'
+import { Hero, Skills, About, Experience, Projects, Certificates, Contact } from './components/Sections'
 
 export default function App() {
   const [showLoader, setShowLoader] = useState(true)
@@ -31,6 +31,7 @@ export default function App() {
         <Skills />
         <About />
         <Experience />
+        <Projects />
         <Certificates />
         <Contact />
       </HorizontalScroll>

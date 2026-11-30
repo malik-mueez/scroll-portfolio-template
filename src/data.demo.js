@@ -53,6 +53,31 @@ export const EXPERIENCE = [
   { company: 'Orbit Agency', role: 'Junior Developer', years: '2018 — 19', colors: ['#ff3da5', '#ffd1e8'] },
 ]
 
+export const PROJECTS = [
+  // href is optional: leave it out and the card isn't a link
+  {
+    title: 'Aurora Commerce', type: 'E-commerce', year: '2025', url: 'aurora-store.example',
+    description: 'A headless storefront with instant search, 3D product previews and a one-page checkout.',
+    tags: ['Next.js', 'Shopify', 'Three.js'], colors: ['#ff5a1f', '#ffd23f'], art: 'rings',
+    href: 'https://github.com/malik-mueez/scroll-portfolio-template',
+  },
+  {
+    title: 'Pulse Analytics', type: 'SaaS dashboard', year: '2024', url: 'pulse.example',
+    description: 'Real-time product analytics with live charts, cohort views and a fully keyboard-driven UI.',
+    tags: ['React', 'TypeScript', 'D3'], colors: ['#4b5cff', '#9be7ff'], art: 'waves',
+  },
+  {
+    title: 'Fieldnotes', type: 'Mobile app', year: '2023', url: 'fieldnotes.example',
+    description: 'An offline-first journaling app for researchers, with voice notes and map-based entries.',
+    tags: ['React Native', 'SQLite', 'Figma'], colors: ['#00c985', '#d6ff5c'], art: 'flow',
+  },
+  {
+    title: 'Mono Type Lab', type: 'Experiment', year: '2023', url: 'typelab.example',
+    description: 'A playground for variable fonts and WebGL text effects, driven entirely by the scroll.',
+    tags: ['WebGL', 'GLSL', 'Vite'], colors: ['#ff3da5', '#9a7bff'], art: 'dots',
+  },
+]
+
 export const CERTIFICATES = [
   { title: 'UX Design Fundamentals', issuer: 'Online course', art: 'flow' },
   { title: 'Web Accessibility', issuer: 'Online course', art: 'rings' },

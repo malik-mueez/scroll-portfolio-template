@@ -66,6 +66,7 @@ export function Cursor() {
 /* ---------------- Nav ---------------- */
 const LINKS = [
   ['experience', 'Experience'],
+  ['projects', 'Projects'],
   ['about', 'About'],
   ['certificates', 'Certificates'],
   ['contact', 'Contact'],

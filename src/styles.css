@@ -208,7 +208,49 @@ html.loaded .char { transform: none; }
 .xp__role { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
 
 /* =========================================================
-   5. CERTIFICATES
+   5. PROJECTS — browser-window cards
+   ========================================================= */
+.proj {
+  width: clamp(360px, 32vw, 540px); height: 100%; max-height: 640px; flex-shrink: 0;
+  display: flex; flex-direction: column; gap: clamp(14px, 2vh, 22px);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px clamp(18px, 2vw, 26px);
+  background: rgba(10, 10, 12, 0.55); position: relative; overflow: hidden;
+  transition: border-color 0.5s, transform 0.8s var(--ease);
+}
+.proj:hover { border-color: var(--pa); transform: translateY(-8px); }
+.proj__window { flex: 1; min-height: 0; display: flex; flex-direction: column; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: #0d0d10; }
+.proj__bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--line); font-size: 10px; text-transform: lowercase; letter-spacing: 0.04em; color: var(--muted); }
+.proj__bar i { width: 7px; height: 7px; border-radius: 50%; background: rgba(236, 232, 225, 0.18); }
+.proj__bar i:first-child { background: var(--pa); }
+.proj__bar span { margin-left: 10px; padding: 3px 10px; border-radius: 100px; background: rgba(236, 232, 225, 0.06); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.proj__cover { position: relative; flex: 1; min-height: 120px; overflow: hidden; }
+.proj__cover canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.55; mix-blend-mode: screen; transition: transform 1.2s var(--ease), opacity 0.6s; }
+.proj__mesh {
+  position: absolute; inset: -20%;
+  background:
+    radial-gradient(circle at 25% 30%, var(--pa), transparent 45%),
+    radial-gradient(circle at 80% 75%, var(--pb), transparent 50%),
+    #0d0d10;
+  opacity: 0.45; filter: blur(30px); transition: opacity 0.6s, transform 1.4s var(--ease);
+}
+.proj:hover .proj__mesh { opacity: 0.85; transform: scale(1.15) rotate(6deg); }
+.proj:hover .proj__cover canvas { transform: scale(1.08); opacity: 0.8; }
+.proj__num {
+  position: absolute; left: 16px; bottom: 6px; font-size: clamp(64px, min(7vw, 13vh), 120px); font-weight: 300;
+  letter-spacing: -0.06em; line-height: 0.8; color: transparent; -webkit-text-stroke: 1px rgba(236, 232, 225, 0.55);
+}
+.proj__body { padding: 0 clamp(8px, 1vw, 16px); }
+.proj__meta { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 11px; }
+.proj__title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font-size: clamp(26px, 2.4vw, 40px); font-weight: 400; letter-spacing: -0.04em; line-height: 1; margin-bottom: 10px; }
+.proj__arrow { font-size: 0.7em; color: var(--muted); transition: transform 0.6s var(--ease), color 0.4s; }
+.proj:hover .proj__arrow { transform: translate(4px, -4px) rotate(45deg); color: var(--pa); }
+.proj__desc { color: var(--muted); font-size: clamp(14px, 1vw, 16px); line-height: 1.45; max-width: 44ch; margin-bottom: 14px; }
+.proj__tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; font-size: 10px; }
+.proj__tags li { padding: 5px 10px; border: 1px solid var(--line); border-radius: 100px; transition: border-color 0.4s, color 0.4s; }
+.proj:hover .proj__tags li { border-color: color-mix(in srgb, var(--pa) 45%, transparent); }
+
+/* =========================================================
+   6. CERTIFICATES
    ========================================================= */
 .cert {
   --h: min(56vh, 560px); height: var(--h); width: calc(var(--h) * 0.75); flex-shrink: 0;
@@ -221,7 +263,7 @@ html.loaded .char { transform: none; }
 .edu { margin-top: 3vh; padding-top: 16px; border-top: 1px solid var(--line); font-size: clamp(15px, 1.2vw, 19px); display: flex; gap: 24px; flex-wrap: wrap; align-items: baseline; }
 
 /* =========================================================
-   6. CONTACT
+   7. CONTACT
    ========================================================= */
 .contact { width: 100vw; justify-content: center; }
 .contact__big { font-size: min(11vw, 20vh); font-weight: 500; letter-spacing: -0.055em; line-height: 0.9; text-transform: uppercase; }
@@ -251,6 +293,9 @@ html.loaded .char { transform: none; }
   .cards::-webkit-scrollbar { display: none; }
   .xp { width: 78vw; height: 62svh; scroll-snap-align: center; }
   .cert { height: auto; width: 66vw; aspect-ratio: 3 / 4; scroll-snap-align: center; }
+  .proj { width: 84vw; height: auto; max-height: none; scroll-snap-align: center; }
+  .proj__cover { min-height: 0; aspect-ratio: 16 / 10; flex: none; }
+  .proj__window { flex: none; }
   .contact .panel__label { position: static; }
   .contact { min-height: 100svh; }
   .contact__big { font-size: 15vw; }

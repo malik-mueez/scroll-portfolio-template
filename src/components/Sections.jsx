@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { state, subscribe, clamp, setTint } from '../lib/engine'
 import { scrollToPanel } from './HorizontalScroll'
 import LabCanvas from './LabCanvas'
-import { PROFILE, SOCIALS, SKILLS, ABOUT, EXPERIENCE, CERTIFICATES, EDUCATION } from '../data'
+import { PROFILE, SOCIALS, SKILLS, ABOUT, EXPERIENCE, PROJECTS, CERTIFICATES, EDUCATION } from '../data'
 
 /* Splits text into masked letters for the intro animation */
 let charIndex = 0
@@ -148,11 +148,63 @@ export function Experience() {
   )
 }
 
-/* ---------------- 5. Certificates ---------------- */
+/* ---------------- 5. Projects ---------------- */
+function ProjectCard({ p, i }) {
+  const Tag = p.href ? 'a' : 'div'
+  const link = p.href ? { href: p.href, target: '_blank', rel: 'noreferrer' } : {}
+  return (
+    <Tag
+      className="proj"
+      style={{ '--pa': p.colors[0], '--pb': p.colors[1] }}
+      onMouseEnter={() => setTint(p.colors[0])}
+      onMouseLeave={() => setTint(null)}
+      {...link}
+    >
+      <div className="proj__window">
+        <div className="proj__bar mono" aria-hidden="true">
+          <i /><i /><i />
+          <span>{p.url || p.title.toLowerCase().replace(/\s+/g, '-') + '.app'}</span>
+        </div>
+        <div className="proj__cover">
+          <div className="proj__mesh" />
+          <LabCanvas art={p.art} />
+          <span className="proj__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+        </div>
+      </div>
+      <div className="proj__body">
+        <div className="proj__meta mono muted">
+          <span>{p.type}</span>
+          <span>{p.year}</span>
+        </div>
+        <h3 className="proj__title">
+          {p.title}
+          {p.href && <span className="proj__arrow" aria-hidden="true">↗</span>}
+        </h3>
+        <p className="proj__desc">{p.description}</p>
+        <ul className="proj__tags mono" aria-label="Built with">
+          {p.tags.map((t) => <li key={t}>{t}</li>)}
+        </ul>
+      </div>
+    </Tag>
+  )
+}
+
+export function Projects() {
+  return (
+    <section className="panel projects" id="projects" data-panel="Projects">
+      <Label n="04" title="Selected work" right={`${String(PROJECTS.length).padStart(2, '0')} projects`} />
+      <div className="cards">
+        {PROJECTS.map((p, i) => <ProjectCard key={p.title} p={p} i={i} />)}
+      </div>
+    </section>
+  )
+}
+
+/* ---------------- 6. Certificates ---------------- */
 export function Certificates() {
   return (
     <section className="panel certificates" id="certificates" data-panel="Certificates">
-      <Label n="04" title="Certifications" right="Always learning" />
+      <Label n="05" title="Certifications" right="Always learning" />
       <div className="cards">
         {CERTIFICATES.map((c) => (
           <div className="cert" key={c.title}>
@@ -166,11 +218,11 @@ export function Certificates() {
   )
 }
 
-/* ---------------- 6. Contact ---------------- */
+/* ---------------- 7. Contact ---------------- */
 export function Contact() {
   return (
     <section className="panel contact" id="contact" data-panel="Contact">
-      <Label n="05" title="Contact" right="Let's talk" />
+      <Label n="06" title="Contact" right="Let's talk" />
       <h2 className="contact__big">Let's build<br />something <em>together</em>.</h2>
       <div className="contact__row">
         <a className="btn" href={`mailto:${PROFILE.email}`}><span>Send me an email</span><span>↗</span></a>

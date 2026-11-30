@@ -44,7 +44,7 @@ npm run preview    # serve the build locally
 
 ## Make it yours
 
-1. **Content:** edit `src/data.js`, which holds the name, role, experience, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it.)
+1. **Content:** edit `src/data.js`, which holds the name, role, experience, projects, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it.)
 2. **Colors and fonts:** edit the `:root` variables at the top of `src/styles.css`. To change the accent, also update `ACCENT` in `src/lib/engine.js` (used by the shader).
 3. **Sections:** reorder or remove panels in `src/App.jsx`. Each panel is a component in `src/components/Sections.jsx`.
 4. **Favicon:** replace `public/favicon.svg` and `public/apple-touch-icon.png`.
@@ -63,8 +63,8 @@ src/
     HorizontalScroll.jsx     vertical scroll → horizontal track
     ShaderBackground.jsx     WebGL background
     Chrome.jsx               loader, wordmark, cursor, nav, progress bar
-    Sections.jsx             Hero, Skills, About, Experience, Certificates, Contact
-    LabCanvas.jsx            generative art on the certificate cards
+    Sections.jsx             Hero, Skills, About, Experience, Projects, Certificates, Contact
+    LabCanvas.jsx            generative art on the project and certificate cards
 ```
 
 ## How the horizontal scroll works
