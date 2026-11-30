@@ -5,10 +5,10 @@
    ========================================================= */
 
 export const PROFILE = {
-  firstName: 'Alex',
-  lastName: 'Carter',
-  fullName: 'Alex Carter',
-  logo: 'alex', // wordmark text, shown with an accent dot
+  firstName: 'Malik',
+  lastName: 'Mueez',
+  fullName: 'Malik Mueez',
+  logo: 'mueez', // wordmark text, shown with an accent dot
   role: 'Creative frontend developer',
   current: 'Lead Frontend Developer @ Northwind Studio',
   city: 'Berlin, Germany',

@@ -9,7 +9,7 @@ const demoContent = {
   name: 'demo-content',
   transformIndexHtml: (html) =>
     html
-      .replace(/<title>.*<\/title>/, '<title>Alex Carter — Portfolio template demo</title>')
+      .replace(/<title>.*<\/title>/, '<title>Malik Mueez — Portfolio template demo</title>')
       .replace(/(<meta (?:name="description"|property="og:\w+") content=")[^"]*"/g, (m, start) =>
         m.includes('og:type') ? m : `${start}Demo of an open-source horizontal-scroll portfolio template (React + WebGL)."`),
 }
