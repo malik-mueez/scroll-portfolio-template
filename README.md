@@ -2,7 +2,7 @@
 
 A fast, horizontal-scrolling developer portfolio with a live WebGL shader background, built with React 19 and Vite. No animation libraries: one shared `requestAnimationFrame` loop drives everything.
 
-**Live demo:** [malik-mueez.github.io/scroll-portfolio-template](https://malik-mueez.github.io/scroll-portfolio-template/) (placeholder content)
+**Live demo:** [scroll-portfolio-template.vercel.app](https://scroll-portfolio-template.vercel.app/) (placeholder content)
 
 ![Hero](docs/preview.jpg)
 ![Experience](docs/preview-experience.jpg)
@@ -45,7 +45,7 @@ npm run preview    # serve the build locally
 
 ## Make it yours
 
-1. **Content:** edit `src/data.js`, which holds the name, role, experience, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it.)
+1. **Content:** edit `src/data.js`, which holds the name, role, experience, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it. Forks always build with `src/data.js`.)
 2. **Colors and fonts:** edit the `:root` variables at the top of `src/styles.css`. To change the accent, also update `ACCENT` in `src/lib/engine.js` (used by the shader).
 3. **Sections:** reorder or remove panels in `src/App.jsx`. Each panel is a component in `src/components/Sections.jsx`.
 4. **Favicon:** replace `public/favicon.svg` and `public/apple-touch-icon.png`.
@@ -57,8 +57,6 @@ npm run preview    # serve the build locally
 **Vercel (recommended):** push to GitHub, then go to [vercel.com/new](https://vercel.com/new) and import the repo. Vite is detected automatically.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/malik-mueez/scroll-portfolio-template)
-
-**GitHub Pages:** the included workflow (`.github/workflows/deploy-pages.yml`) builds the demo on every push to `master`. In your fork, open Settings → Pages and set Source to "GitHub Actions". Remove `DEMO: "1"` from the workflow to publish your own content instead.
 
 **Anywhere else:** run `npm run build` and upload the `dist/` folder to any static host (Netlify, Cloudflare Pages, GitHub Pages).
 
