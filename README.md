@@ -6,11 +6,14 @@ A fast, horizontal-scrolling developer portfolio with a live WebGL shader backgr
 
 ![Hero](docs/preview.jpg)
 ![Experience](docs/preview-experience.jpg)
+![Projects](docs/preview-projects.jpg)
 
 ## Features
 
 - **Horizontal scroll on desktop.** Native vertical scroll is mapped to a horizontal track, so mouse wheels, trackpads (including sideways swipes), the keyboard (← →) and the scrollbar all work.
-- **WebGL shader background.** Domain-warped noise that bends around the cursor, drifts as you scroll and takes on each experience card's color on hover. Falls back to a CSS gradient when WebGL isn't available.
+- **WebGL shader background.** Domain-warped noise that bends around the cursor, drifts as you scroll and takes on each experience or project card's color on hover. Falls back to a CSS gradient when WebGL isn't available.
+- **Sections:** hero, skills marquee, about with count-up stats, experience, projects, certificates and contact.
+- **Projects as browser windows.** Each project card has a URL bar, a generative cover in the project's colors, type, year, description, tech tags and an optional link.
 - **Intro loader** with a wordmark, a split-letter hero, a custom cursor, a scroll-linked word reveal, count-up stats and small generative-art canvases.
 - **Phone layout.** Below 768px it becomes a normal vertical page with swipeable card rows.
 - **Accessible defaults.** Respects `prefers-reduced-motion`, uses real links and headings, and gives the hero an `aria-label`.
