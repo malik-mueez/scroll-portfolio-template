@@ -1,0 +1,35 @@
+{
+  "name": "mueez-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Horizontal-scroll developer portfolio with a WebGL shader background \u2014 React 19 + Vite, no animation libraries.",
+  "author": "Mueez Ur Rehman",
+  "license": "MIT",
+  "keywords": [
+    "portfolio",
+    "react",
+    "vite",
+    "webgl",
+    "horizontal-scroll",
+    "creative-developer"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}
