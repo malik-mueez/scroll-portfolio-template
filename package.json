@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Horizontal-scroll developer portfolio with a WebGL shader background \u2014 React 19 + Vite, no animation libraries.",
-  "author": "Mueez Ur Rehman",
+  "author": "Malik Mueez",
   "license": "MIT",
   "keywords": [
     "portfolio",

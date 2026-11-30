@@ -1,86 +1,87 @@
 /* =========================================================
    ALL SITE CONTENT LIVES HERE — edit this file to make the site yours.
    (Saara content yahan hai — sirf yeh file edit karein.)
+   Everything except the name is placeholder content.
    ========================================================= */
-
 export const PROFILE = {
-  firstName: 'Mueez',
-  lastName: 'Rehman',
-  fullName: 'Mueez Ur Rehman',
+  firstName: 'Malik',
+  lastName: 'Mueez',
+  fullName: 'Malik Mueez',
   logo: 'mueez', // wordmark text, shown with an accent dot
-  role: 'Senior UI/UX developer',
-  current: 'Senior UI/UX Developer @ Oxiliry Limited',
-  city: 'Lahore, Pakistan',
-  timezone: 'Asia/Karachi',
-  timeLabel: 'Lahore',
-  email: 'mueezur.rehmankhan123@hotmail.com',
-  phone: '+923030193997',
-  phoneLabel: '+92 303 0193997',
-  intro: 'turning designs into responsive, accessible interfaces for web and mobile.',
-  sub: '8+ years across web, e-commerce and mobile.',
+  role: 'Creative frontend developer',
+  current: 'Lead Frontend Developer @ Northwind Studio',
+  city: 'Berlin, Germany',
+  timezone: 'Europe/Berlin',
+  timeLabel: 'Berlin',
+  email: 'hello@example.com',
+  phone: '+15550100',
+  phoneLabel: '+1 555 0100',
+  intro: 'building fast, playful interfaces for the web.',
+  sub: '7+ years across product, agency and startup teams.',
 }
 
 export const SOCIALS = [
-  // TODO: add your real profile links
   { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
-  { label: 'GitHub', href: 'https://github.com/' },
+  { label: 'GitHub', href: 'https://github.com/malik-mueez/scroll-portfolio-template' },
 ]
 
 export const SKILLS = [
-  'HTML5', 'CSS3', 'JavaScript', 'Angular', 'React Native', 'Shopify',
-  'WordPress', 'Figma', 'Adobe XD', 'HubSpot', 'Bootstrap', 'UI / UX',
+  'HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Next.js',
+  'WebGL', 'Three.js', 'Node.js', 'Figma', 'Tailwind', 'UI / UX',
 ]
 
 export const ABOUT = {
   // [text, highlight?]: highlighted parts use the accent color
   text: [
-    ['I sit between design and code — shaping layouts in '],
-    ['Figma & Adobe XD', true],
-    [', then building them into fast, accessible interfaces that work on every screen.'],
+    ['I design and build interfaces that feel alive — from '],
+    ['motion & shaders', true],
+    [' to the quiet details that make a product easy to use on every screen.'],
   ],
   stats: [
-    { value: 8, suffix: '+', label: 'Years of experience' },
-    { value: 45, suffix: '+', label: 'Mockups built into code' },
-    { value: 4, suffix: '', label: 'Google & Microsoft certificates' },
+    { value: 7, suffix: '+', label: 'Years of experience' },
+    { value: 60, suffix: '+', label: 'Projects shipped' },
+    { value: 4, suffix: '', label: 'Certificates' },
   ],
 }
 
 export const EXPERIENCE = [
-  { company: 'Oxiliry Limited', role: 'Senior UI/UX Developer', years: '2025 — Now', colors: ['#ffd23f', '#ff5a1f'], current: true },
-  { company: 'Systems Limited', role: 'UI Consultant', years: '2021 — 25', colors: ['#ff5a1f', '#ffc36b'] },
-  { company: 'PureLogics', role: 'Frontend Developer', years: '2020 — 21', colors: ['#4b5cff', '#9be7ff'] },
-  { company: 'Douxl Technologies', role: 'Software Developer', years: '2020', colors: ['#00c985', '#d6ff5c'] },
-  { company: 'W Group', role: 'Software Engineer', years: '2019 — 20', colors: ['#ff3da5', '#ffd1e8'] },
-  { company: 'COMSATS Software House', role: 'Junior Software Engineer', years: '2018 — 19', colors: ['#9a7bff', '#2a1bff'] },
+  { company: 'Northwind Studio', role: 'Lead Frontend Developer', years: '2024 — Now', colors: ['#ffd23f', '#ff5a1f'], current: true },
+  { company: 'Lumen Labs', role: 'Senior UI Engineer', years: '2022 — 24', colors: ['#ff5a1f', '#ffc36b'] },
+  { company: 'Pixel & Co.', role: 'Frontend Developer', years: '2020 — 22', colors: ['#4b5cff', '#9be7ff'] },
+  { company: 'Brightpath', role: 'Web Developer', years: '2019 — 20', colors: ['#00c985', '#d6ff5c'] },
+  { company: 'Orbit Agency', role: 'Junior Developer', years: '2018 — 19', colors: ['#ff3da5', '#ffd1e8'] },
 ]
 
 export const PROJECTS = [
-  // TODO: replace these examples with your own projects.
-  // href is optional: leave it out and the card isn't a link.
-  // art picks the cover pattern: 'flow' | 'rings' | 'dots' | 'waves'
+  // href is optional: leave it out and the card isn't a link
   {
-    title: 'Storefront Redesign', type: 'E-commerce', year: '2025', url: 'your-store.com',
-    description: 'A short line about what you built, the problem it solved and the result.',
-    tags: ['Shopify', 'Liquid', 'Figma'], colors: ['#ff5a1f', '#ffd23f'], art: 'rings',
-    href: 'https://example.com',
+    title: 'Aurora Commerce', type: 'E-commerce', year: '2025', url: 'aurora-store.example',
+    description: 'A headless storefront with instant search, 3D product previews and a one-page checkout.',
+    tags: ['Next.js', 'Shopify', 'Three.js'], colors: ['#ff5a1f', '#ffd23f'], art: 'rings',
+    href: 'https://github.com/malik-mueez/scroll-portfolio-template',
   },
   {
-    title: 'Admin Dashboard', type: 'Web app', year: '2024', url: 'dashboard.app',
-    description: 'A short line about what you built, the problem it solved and the result.',
-    tags: ['Angular', 'TypeScript', 'Bootstrap'], colors: ['#4b5cff', '#9be7ff'], art: 'waves',
+    title: 'Pulse Analytics', type: 'SaaS dashboard', year: '2024', url: 'pulse.example',
+    description: 'Real-time product analytics with live charts, cohort views and a fully keyboard-driven UI.',
+    tags: ['React', 'TypeScript', 'D3'], colors: ['#4b5cff', '#9be7ff'], art: 'waves',
   },
   {
-    title: 'Mobile App', type: 'Mobile', year: '2023', url: 'mobile.app',
-    description: 'A short line about what you built, the problem it solved and the result.',
-    tags: ['React Native', 'Figma'], colors: ['#00c985', '#d6ff5c'], art: 'flow',
+    title: 'Fieldnotes', type: 'Mobile app', year: '2023', url: 'fieldnotes.example',
+    description: 'An offline-first journaling app for researchers, with voice notes and map-based entries.',
+    tags: ['React Native', 'SQLite', 'Figma'], colors: ['#00c985', '#d6ff5c'], art: 'flow',
+  },
+  {
+    title: 'Mono Type Lab', type: 'Experiment', year: '2023', url: 'typelab.example',
+    description: 'A playground for variable fonts and WebGL text effects, driven entirely by the scroll.',
+    tags: ['WebGL', 'GLSL', 'Vite'], colors: ['#ff3da5', '#9a7bff'], art: 'dots',
   },
 ]
 
 export const CERTIFICATES = [
-  { title: 'Google UX Design', issuer: 'Google', art: 'flow' },
-  { title: 'Google Project Management', issuer: 'Google', art: 'rings' },
-  { title: 'Google Analytics', issuer: 'Google', art: 'dots' },
-  { title: 'MTA — ASP.NET', issuer: 'Microsoft', art: 'waves' },
+  { title: 'UX Design Fundamentals', issuer: 'Online course', art: 'flow' },
+  { title: 'Web Accessibility', issuer: 'Online course', art: 'rings' },
+  { title: 'WebGL & Shaders', issuer: 'Online course', art: 'dots' },
+  { title: 'Advanced React', issuer: 'Online course', art: 'waves' },
 ]
 
-export const EDUCATION = 'Computer Science — COMSATS Institute of Information Technology, Lahore · 2018'
+export const EDUCATION = 'B.Sc. Computer Science — Example University · 2018'

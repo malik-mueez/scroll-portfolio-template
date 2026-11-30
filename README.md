@@ -44,12 +44,12 @@ npm run preview    # serve the build locally
 
 ## Make it yours
 
-1. **Content:** edit `src/data.js`, which holds the name, role, experience, projects, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it.)
+1. **Content:** edit `src/data.js`, which holds the name, role, experience, projects, certificates, skills, contact details and social links. It ships with placeholder content.
 2. **Colors and fonts:** edit the `:root` variables at the top of `src/styles.css`. To change the accent, also update `ACCENT` in `src/lib/engine.js` (used by the shader).
 3. **Sections:** reorder or remove panels in `src/App.jsx`. Each panel is a component in `src/components/Sections.jsx`.
 4. **Favicon:** replace `public/favicon.svg` and `public/apple-touch-icon.png`.
 
-> **Please replace the personal content.** The code is MIT-licensed, so use it however you like. The name, résumé details, contact information and logo in `src/data.js` and `public/` describe a real person, so swap in your own before you publish.
+> **Make it your own.** The code is MIT-licensed, so use it however you like. The content in `src/data.js` is placeholder text, and the name and logo are the author's, so swap in your own details before you publish.
 
 ## Project structure
 
@@ -77,5 +77,5 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-Code: [MIT](LICENSE) © 2026 Mueez Ur Rehman.
+Code: [MIT](LICENSE) © 2026 Malik Mueez.
 Fonts: [Space Grotesk](https://github.com/floriankarsten/space-grotesk) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License, bundled through [Fontsource](https://fontsource.org).
