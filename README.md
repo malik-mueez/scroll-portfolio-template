@@ -2,8 +2,6 @@
 
 A fast, horizontal-scrolling developer portfolio with a live WebGL shader background, built with React 19 and Vite. No animation libraries: one shared `requestAnimationFrame` loop drives everything.
 
-**Live site:** [your-link.vercel.app](https://your-link.vercel.app) <!-- TODO: replace after deploying -->
-
 ![Hero](docs/preview.jpg)
 ![Experience](docs/preview-experience.jpg)
 
@@ -52,7 +50,7 @@ npm run preview    # serve the build locally
 
 > **Please replace the personal content.** The code is MIT-licensed, so use it however you like. The name, résumé details, contact information and logo in `src/data.js` and `public/` describe a real person, so swap in your own before you publish.
 
-## Deploy
+## Deploy your own copy
 
 **Vercel (recommended):** push to GitHub, then go to [vercel.com/new](https://vercel.com/new) and import the repo. Vite is detected automatically.
 
