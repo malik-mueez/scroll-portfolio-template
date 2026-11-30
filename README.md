@@ -25,7 +25,6 @@ A fast, horizontal-scrolling developer portfolio with a live WebGL shader backgr
 | Re-renders while scrolling | none: animations write to the DOM through refs |
 | Shader | rendered at 50–70% resolution, `mediump`, low-power GPU hint |
 | Canvases | draw only while on screen |
-| Caching | `vercel.json` sets one-year immutable caching on `/assets` |
 
 ## Quick start
 
@@ -39,26 +38,18 @@ npm run dev        # http://localhost:5173
 ```
 
 ```bash
-npm run build      # production build in dist/
+npm run build      # production build in dist/, ready for any static host
 npm run preview    # serve the build locally
 ```
 
 ## Make it yours
 
-1. **Content:** edit `src/data.js`, which holds the name, role, experience, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it. Forks always build with `src/data.js`.)
+1. **Content:** edit `src/data.js`, which holds the name, role, experience, certificates, skills, contact details and social links. (`src/data.demo.js` holds the made-up content used by the live demo; `DEMO=1 npm run build` builds with it.)
 2. **Colors and fonts:** edit the `:root` variables at the top of `src/styles.css`. To change the accent, also update `ACCENT` in `src/lib/engine.js` (used by the shader).
 3. **Sections:** reorder or remove panels in `src/App.jsx`. Each panel is a component in `src/components/Sections.jsx`.
 4. **Favicon:** replace `public/favicon.svg` and `public/apple-touch-icon.png`.
 
 > **Please replace the personal content.** The code is MIT-licensed, so use it however you like. The name, résumé details, contact information and logo in `src/data.js` and `public/` describe a real person, so swap in your own before you publish.
-
-## Deploy your own copy
-
-**Vercel (recommended):** push to GitHub, then go to [vercel.com/new](https://vercel.com/new) and import the repo. Vite is detected automatically.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/malik-mueez/scroll-portfolio-template)
-
-**Anywhere else:** run `npm run build` and upload the `dist/` folder to any static host (Netlify, Cloudflare Pages, GitHub Pages).
 
 ## Project structure
 
